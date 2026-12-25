@@ -24,13 +24,24 @@ const dancing = Dancing_Script({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('http://localhost:3000'),
-  title: 'Bella Nails Atelier | Nail Design & Spa dos Pés (Demonstrativo)',
-  description: 'Modelo demonstrativo para estúdios de unhas e manicures. Alongamento de unhas, nail design e spa dos pés com agendamento direto.',
-  keywords: 'manicure, unhas em gel, alongamento de unhas, spa dos pes, nail design, modelo site manicure',
+  metadataBase: new URL('https://beleza.konnexy.com.br'),
+  title: 'Bella Nails Atelier | Modelo de site para nail studio',
+  description: 'Modelo demonstrativo Konnexy para estúdios de unhas, com catálogo de manicure, alongamento, portfólio e simulação de agendamento. Conteúdo e valores ilustrativos.',
+  alternates: { canonical: '/' },
+  robots: { index: false, follow: true },
   openGraph: {
-    title: 'Bella Nails Atelier | Nail Design & Spa dos Pés',
-    description: 'Unhas cuidadas para destacar seu estilo. Beleza, cuidado e qualidade em cada detalhe.',
+    type: 'website',
+    locale: 'pt_BR',
+    siteName: 'Konnexy — Modelos de Sites',
+    url: '/',
+    title: 'Bella Nails Atelier | Modelo demonstrativo Konnexy',
+    description: 'Explore um modelo de página para nail studios, com serviços e simulação de agendamento. Marca e conteúdo ilustrativos.',
+    images: [{ url: '/images/hero-nails.jpg', alt: 'Imagem ilustrativa de unhas decoradas no modelo Bella Nails' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Bella Nails Atelier | Modelo demonstrativo Konnexy',
+    description: 'Modelo de site para nail studios, com serviços e simulação de agendamento.',
     images: ['/images/hero-nails.jpg'],
   },
 };
