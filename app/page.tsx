@@ -38,7 +38,7 @@ const WHATSAPP_NUMBER = '5511991983234';
 const INSTAGRAM_HANDLE = BRAND_CONFIG.instagram;
 
 const whatsapp = (message: string) =>
-  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Demonstração de página — ' + message)}`;
 
 interface ServiceItem {
   id: string;
@@ -121,10 +121,10 @@ const works = [
 ];
 
 const benefits = [
-  { icon: CalendarDays, label: 'Mais agendamentos', sub: 'Horários marcados pelo WhatsApp' },
-  { icon: Eye, label: 'Apresenta seus serviços', sub: 'Técnicas e biossegurança esterilizada' },
-  { icon: MapPin, label: 'Facilita sua localização', sub: 'Fácil acesso em Guaianases - SP' },
-  { icon: Users, label: 'Atrai novas clientes', sub: 'Atendimento humanizado e exclusivo' },
+  { icon: CalendarDays, label: 'Caminho para agendar', sub: 'Horários marcados pelo WhatsApp' },
+  { icon: Eye, label: 'Apresenta seus serviços', sub: 'Exemplo de técnicas e cuidados' },
+  { icon: MapPin, label: 'Facilita sua localização', sub: 'Exemplo de localização em Guaianases - SP' },
+  { icon: Users, label: 'Apresenta o negócio', sub: 'Exemplo de atendimento personalizado' },
 ];
 
 export default function Home() {
@@ -159,7 +159,7 @@ export default function Home() {
         <section className="cover" id="inicio" aria-label={`Apresentação ${BRAND_CONFIG.name}`}>
           <Image
             src="/images/hero-nails.jpg"
-            alt={`Unhas elegantes decoradas - ${BRAND_CONFIG.name}`}
+            alt="Imagem ilustrativa de unhas elegantes decoradas"
             fill
             priority
             sizes="100vw"
@@ -176,17 +176,17 @@ export default function Home() {
 
             <div className="coverTag">
               <Heart size={14} className="tagHeart" aria-hidden="true" />
-              <span>Mais que unhas é autoestima ♥</span>
+              <span>Modelo demonstrativo Konnexy</span>
             </div>
 
             <h1 className="coverHeadline">
               Uma página <em>profissional</em><br />
-              para transformar<br />
-              visitas em <em>agendamentos</em>
+              para nail studios,<br />
+              com foco em <em>agendamentos</em>
             </h1>
 
             <p className="coverLead">
-              Atendimento exclusivo em Guaianases, biossegurança rigorosa e o cuidado que você merece em cada detalhe.
+              Modelo de site para nail design e spa dos pés. Marca, fotos, serviços, valores e depoimento são ilustrativos; não representam atendimento confirmado.
             </p>
 
             <div className="coverBenefits" role="list">
@@ -229,7 +229,7 @@ export default function Home() {
               </div>
               <div className="experienceBadge">
                 <Sparkles size={14} aria-hidden="true" />
-                <span>Horários com hora marcada</span>
+                <span>Simulação de agendamento</span>
               </div>
             </header>
 
@@ -241,7 +241,6 @@ export default function Home() {
                   fill
                   sizes="(max-width: 768px) 100vw, 720px"
                   className="objectCover heroInteractiveImg"
-                  priority
                 />
                 <div className="heroPhotoShade" />
 
@@ -280,12 +279,12 @@ export default function Home() {
                       aria-label={`Agendar horário com ${BRAND_CONFIG.name} pelo WhatsApp`}
                     >
                       <MessageCircle size={20} aria-hidden="true" />
-                      <span>Agendar pelo WhatsApp</span>
+                      <span>Simular agendamento</span>
                       <ArrowRight size={18} aria-hidden="true" />
                     </a>
                     <span className="heroCtaContext">
                       <Clock size={13} aria-hidden="true" />
-                      Resposta rápida em minutos • Sem compromisso
+                      Exemplo de agendamento pelo contato configurado
                     </span>
                   </div>
                 </div>
@@ -333,7 +332,7 @@ export default function Home() {
             <div className="centerTitle">
               <span className="eyebrow">Beleza & autocuidado</span>
               <h2>Nossos Serviços</h2>
-              <p>Beleza e cuidado do jeito que você merece</p>
+              <p>Catálogo demonstrativo de manicure, alongamento, nail design e spa dos pés.</p>
             </div>
 
             {/* Abas de filtro inspiradas em motionsites.ai e unsection */}
@@ -394,7 +393,7 @@ export default function Home() {
                     </div>
                     <div className="serviceFooterRow">
                       <div className="priceBlock">
-                        <span className="priceLabel">A partir de</span>
+                        <span className="priceLabel">Valor ilustrativo</span>
                         <strong className="servicePriceVal">{service.price}</strong>
                       </div>
                       <a
@@ -404,7 +403,7 @@ export default function Home() {
                         rel="noreferrer"
                         aria-label={`Agendar ${service.name} pelo WhatsApp`}
                       >
-                        <span>Agendar</span>
+                        <span>Simular</span>
                         <ArrowRight size={14} aria-hidden="true" />
                       </a>
                     </div>
@@ -417,8 +416,8 @@ export default function Home() {
             <div className="workPanel" id="trabalhos">
               <div className="workPanelHeader">
                 <div>
-                  <span className="eyebrow">Portfólio Real</span>
-                  <h3>Veja alguns dos meus trabalhos</h3>
+                  <span className="eyebrow">Portfólio ilustrativo</span>
+                  <h3>Exemplos de trabalhos</h3>
                   <p className="panelSubtitle">Acabamentos autênticos feitos com carinho e dedicação</p>
                 </div>
                 <a
@@ -466,8 +465,8 @@ export default function Home() {
             <div className="priceBox" id="valores">
               <div className="centerTitle compact">
                 <span className="eyebrow">Transparência Total</span>
-                <h2>Valores</h2>
-                <p>Confira os serviços disponíveis e selecione para agendar</p>
+                <h2>Valores ilustrativos</h2>
+                <p>Veja como o cliente pode selecionar um serviço e simular um agendamento.</p>
               </div>
 
               <div className="interactivePriceContainer">
@@ -510,11 +509,11 @@ export default function Home() {
                     rel="noreferrer"
                   >
                     <MessageCircle size={18} aria-hidden="true" />
-                    <span>Agendar este serviço</span>
+                    <span>Simular este serviço</span>
                     <ArrowRight size={16} aria-hidden="true" />
                   </a>
                   <p className="priceNotice">
-                    * Valores podem variar conforme a decoração e modelo escolhido.
+                    * Valores de exemplo, não são condições comerciais confirmadas.
                   </p>
                 </div>
               </div>
@@ -529,7 +528,7 @@ export default function Home() {
               <span className="locationPin" aria-hidden="true"><MapPin size={28} /></span>
               <div>
                 <h2>Atendimento</h2>
-                <p>Estou te esperando!</p>
+                <p>Exemplo de atendimento e localização</p>
               </div>
             </header>
 
@@ -537,7 +536,7 @@ export default function Home() {
               <div className="locationThumb">
                 <Image
                   src="/images/client-review.jpg"
-                  alt={`Espaço ${BRAND_CONFIG.name}`}
+                  alt="Foto ilustrativa do modelo"
                   fill
                   sizes="64px"
                   className="objectCover"
@@ -548,7 +547,7 @@ export default function Home() {
                 <span>Atendimento com horário agendado com hora marcada</span>
                 <span className="locationSafe">
                   <ShieldCheck size={14} aria-hidden="true" />
-                  Ambiente higienizado e materiais 100% esterilizados
+                  Exemplo de informação sobre higiene; confirmar na versão real
                 </span>
               </div>
             </div>
@@ -558,11 +557,11 @@ export default function Home() {
               <div className="ctaBlockWithContext">
                 <a className="whatsappBtn wide" href={bookingUrl} target="_blank" rel="noreferrer">
                   <MessageCircle size={21} aria-hidden="true" />
-                  <span>Agendar pelo WhatsApp</span>
+                  <span>Simular agendamento</span>
                   <ArrowRight size={18} aria-hidden="true" />
                 </a>
                 <span className="ctaSubContext">
-                  Horários flexíveis de terça a sábado • Atendimento personalizado
+                  Horários e disponibilidade não confirmados neste modelo
                 </span>
               </div>
 
@@ -597,21 +596,21 @@ export default function Home() {
               <div className="testimonialTitle">
                 <span className="heartIcon" aria-hidden="true">♡</span>
                 <div>
-                  <h3>Depoimentos</h3>
-                  <p>O que minhas clientes estão dizendo</p>
+                  <h3>Exemplo de depoimento</h3>
+                  <p>Depoimento ilustrativo, não é uma avaliação real</p>
                 </div>
               </div>
 
               <div className="quoteCard">
                 <Image
                   src="/images/client-review.jpg"
-                  alt="Foto da cliente"
+                  alt="Foto ilustrativa"
                   width={64}
                   height={64}
                   className="quoteAvatar"
                 />
                 <div className="quoteTextWrap">
-                  <div className="stars" aria-label="Avaliação 5 estrelas">
+                  <div className="stars" aria-label="Exemplo ilustrativo de estrelas">
                     <Star size={16} fill="currentColor" />
                     <Star size={16} fill="currentColor" />
                     <Star size={16} fill="currentColor" />
@@ -621,7 +620,7 @@ export default function Home() {
                   <blockquote>
                     “Amei o atendimento! Minhas unhas ficaram perfeitas, muito capricho e delicadeza. Super indico!”
                   </blockquote>
-                  <cite className="quoteAuthor">— Cliente Satisfeita</cite>
+                  <cite className="quoteAuthor">— Exemplo fictício</cite>
                 </div>
               </div>
 
@@ -701,6 +700,13 @@ export default function Home() {
               </ul>
             </div>
 
+            <div className="includedCard">
+              <h3>Perguntas sobre o modelo</h3>
+              <p><strong>É um salão real?</strong> Não. Esta página demonstra como um negócio de beleza pode apresentar serviços e organizar o caminho até o WhatsApp.</p>
+              <p><strong>Posso adaptar para o meu studio?</strong> Sim, a identidade, as fotos autorizadas, os serviços e os contatos podem ser personalizados na proposta.</p>
+              <p><strong>O botão confirma uma reserva?</strong> Não. Ele abre uma conversa no contato configurado; não cria nem confirma horários automaticamente.</p>
+            </div>
+
             <div className="proposalCtaWrap">
               <a
                 className="proposalCta"
@@ -714,12 +720,12 @@ export default function Home() {
                 <ArrowRight size={20} aria-hidden="true" />
               </a>
               <span className="proposalConfidence">
-                Garantia de satisfação • Atendimento ágil e consultivo
+                Proposta personalizada • Escopo e prazo combinados
               </span>
             </div>
 
             <div className="proposalNotes">
-              <span>● Entrega em poucos dias</span>
+              <span>● Prazo combinado em proposta</span>
               <span>● Suporte e ajustes iniciais</span>
             </div>
           </div>
